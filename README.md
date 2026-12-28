@@ -1,5 +1,4 @@
-# SafePulse-AI
-THE PROJECT IS REGARDING THE EMERGENCY RESPONSE, ACCIDENT DETECTION, AND REAL-TIME MEDICAL ASSISTANCE SYSTEM
+
 # SafePulse AI: AI-Based Framework for Intelligent Emergency Response, Accident Detection, and Real-Time Medical Assistance System
 
 A city-scale, event-driven intelligent emergency and medical orchestration platform demonstrating real-time resource coordination, automated accident and crisis detection, conflict resolution, dynamic risk scoring, and post-incident AI learning.
